@@ -1,0 +1,29 @@
+body{
+    background-image: url("./imágenes/portada.jpeg");
+    background-size: cover;
+    background-position: absolute;
+}
+
+.introduccion{
+    text-align: right;
+    margin-top: 500px;
+    border-radius:10px;
+    p{
+        color: #d4af37;
+        font-size: 1.2rem;
+        font-weight: 700;
+        padding: 20px;
+        margin: 15px;
+        text-decoration: none;
+        content: 150px;
+        height: 50%;
+    }
+}
+
+.contenedor{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+

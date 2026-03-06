@@ -1,0 +1,16 @@
+.boton{
+    width:35%;
+    background-color:#d4af37;
+    border-radius:10px;
+    a{
+        color: black;
+        font-size: 1.2rem;
+        font-weight: 700;
+        text-align: center;
+        padding: 20px;
+        margin: 15px;
+        text-decoration: none;
+        content: 150px;
+        height: 50%;
+    }
+}
